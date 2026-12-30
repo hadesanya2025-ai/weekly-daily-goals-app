@@ -1,0 +1,5 @@
+# Only the settings this app relies on. `supabase link` fills in the rest.
+[functions.send-reminders]
+# Called by pg_cron with an x-cron-secret header, and by the app with the user's token for a test push.
+# The function checks both itself.
+verify_jwt = false

@@ -1,0 +1,13 @@
+node_modules
+dist
+.env.local
+.env*.local
+supabase/.temp
+supabase/.branches
+*.local.sql
+
+# Local-only files
+.DS_Store
+dist*.zip
+sheet-export
+screenshots

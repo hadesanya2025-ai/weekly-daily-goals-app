@@ -1,0 +1,9 @@
+{
+  "name": "Weekly Daily Goals",
+  "short_name": "Goals",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3efe6",
+  "theme_color": "#24406b",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
